@@ -1,0 +1,125 @@
+/* Importação da Fonte */
+@import url('https://fonts.googleapis.com/css2?family=Geologica:wght@100..900&display=swap');
+
+/* Reset básico e estilização do corpo da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Usa a primeira imagem (teste.jpg) como fundo */
+    background-image: url('../_imagens/teste.png');
+    background-size: cover; /* Garante que a imagem cubra toda a área */
+    background-position: center; /* Centraliza a imagem */
+    background-repeat: no-repeat;
+    /* Define a fonte importada */
+    font-family: 'Geologica', sans-serif;
+    
+    /* Centraliza o formulário na tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Altura mínima da viewport */
+    padding: 20px;
+}
+
+/* Estilo do container principal do formulário (que se parece com o da segunda imagem) */
+.tudo {
+    background-color: #6e6e6e80; /* Fundo branco semi-transparente */
+    /* backdrop-filter: blur(0px); Efeito de desfoque para o "vidro fosco" */
+    padding: 30px;
+    border-radius: 60px; /* Bordas arredondadas */
+    box-shadow: 0 2px 20px #FFFFFF; /* Sombra suave */
+    /* width: 910px; */
+    /* max-width: 900px; Largura máxima para centralizar */
+    /* text-align: center;
+    justify-content: center; */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Borda sutil */
+    height: 700px;
+    width: 700px;
+}
+/* Estilo para a logo e o título */
+#tentativa{
+    margin-left: 40px;
+}
+.tudo img {
+    width: 40%; /* Largura definida para a centralização com margin: auto */
+    height: auto;
+    filter: drop-shadow(0 0 5px rgb(255, 255, 255));
+    
+    /* Centralização: */
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+
+/* Estilo para os campos de entrada (E-mail e Senha) */
+.tudo > div {
+    margin-left: 85px;
+    margin-bottom: 20px;
+}
+
+.tudo label {
+    text-align: left;
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.tudo input[type="email"],
+.tudo input[type="password"] {
+    width: 85%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.8); /* Fundo do input levemente opaco */
+    color: #333;
+    font-size: 1.1rem;
+    outline: none;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.tudo input[type="email"]:focus,
+.tudo input[type="password"]:focus {
+    background-color: #fff;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para o botão "Entrar" */
+#teste{
+    margin-left: 19%;
+}
+.actions input[type="submit"] {
+    width: 50%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #333; /* Cor escura como no exemplo */
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.actions input[type="submit"]:hover {
+    background-color: #555;
+}
+
+/* Estilo para os links (Cadastre-se e Esqueceu sua senha?) */
+#cadas{
+    margin-left: 200px;
+}
+.actions a {
+    color: #000; /* Cor preta para o texto */
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-top: 5px;
+    margin-left: 170px;
+    transition: color 0.3s;
+}

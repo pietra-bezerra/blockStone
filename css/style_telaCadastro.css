@@ -1,0 +1,153 @@
+/* style_cadastro.css */
+
+/* Reset básico para remover margens e preenchimentos padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Garante que padding e border sejam incluídos na largura/altura */
+    font-family: Arial, sans-serif;
+    /* Fonte padrão */
+}
+
+body {
+    background-color: #333333;
+    /* Cor de fundo da página conforme a imagem */
+    display: flex;
+    /* Usado para centralizar o card na página */
+    justify-content: center;
+    /* Centraliza horizontalmente */
+    align-items: center;
+    /* Centraliza verticalmente */
+    min-height: 100vh;
+    /* Ocupa a altura total da viewport */
+    color: #f0f0f0;
+    /* Cor padrão do texto (para labels, etc.) */
+}
+
+.container-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    /* Ocupa a largura total para o Flexbox */
+}
+
+.card-cadastro {
+    background-color: #6E6E6E;
+    /* Cor de fundo do card principal */
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+    /* Sombra mais escura para o card */
+    display: flex;
+    /* Divide o card em duas colunas (formulário e marca) */
+    padding: 30px;
+    height: 700px;
+    width: 1600px;
+    /* Largura total do card conforme a imagem */
+    gap: 40px;
+    /* Espaçamento entre as duas seções */
+}
+
+.form-section {
+    flex: 1;
+    /* Ocupa 1 parte do espaço disponível */
+    display: flex;
+    flex-direction: column;
+    /* Organiza os campos de entrada em coluna */
+    gap: 15px;
+    /* Espaçamento entre os grupos de input */
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 19px;
+    margin-bottom: 5px;
+    margin-left: 6%;
+    /* Alinha o texto das labels à esquerda */
+    color: #e0e0e0;
+    /* Cor das labels */
+}
+
+.input-group input {
+    margin-left: 60px;
+    width: 80%;
+    background-color: #f0f0f0;
+    /* Fundo dos inputs */
+    border: none;
+    border-radius: 5px;
+    padding: 12px 15px;
+    /* Aumenta o padding para inputs maiores */
+    font-size: 1em;
+    color: #333;
+    /* Cor do texto digitado */
+    outline: none;
+    /* Remove o contorno ao focar */
+}
+
+.input-group input::placeholder {
+    color: #888;
+    /* Cor do placeholder */
+}
+
+.brand-section {
+    /* flex: 0.6; */
+    /* Ocupa um pouco menos espaço que o formulário */
+    display: flex;
+    margin-top: 20%;
+    flex-direction: column;
+    align-items: center;
+    /* Centraliza itens horizontalmente */
+    justify-content: center;
+    /* Centraliza itens verticalmente */
+    /* mento entre logo, texto e botão */
+    text-align: center;
+}
+
+.brand-section img {
+    margin-bottom: 20%;
+    width:  90%;
+    margin-right: 25%;
+    /* Tamanho da logo */
+    /* height: auto; */
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+    /* Sombra para destacar a logo */
+}
+
+.brand-section button {
+    margin-right: 25%;
+    width: 45%;
+    border: 1px solid#FFFFFF;
+    background-color: #333;
+    /* Cor do botão "Cadastrar" */
+    color: #f0f0f0;
+    /* Cor do texto do botão */
+    border-radius: 10px;
+    padding: 15px 40px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-bottom: 100%;
+    /* Transição suave ao passar o mouse */
+    /* margin-top: 20px; */
+    /* Espaço acima do botão */
+}
+
+.brand-section button:hover {
+    background-color: #555;
+    /* Cor do botão ao passar o mouse */
+}
+
+/* Opcional: Estilo para o canto superior esquerdo "Gardasol - EBP"
+.header-info {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: #ccc;
+    font-size: 0.8em;
+} */
